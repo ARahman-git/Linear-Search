@@ -1,0 +1,3 @@
+D:/C++/New folder/cmake-build-debug/CMakeFiles/New_folder.dir
+D:/C++/New folder/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/C++/New folder/cmake-build-debug/CMakeFiles/rebuild_cache.dir
